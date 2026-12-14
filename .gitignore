@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+
+# Backups
+backup_avant_https_ssh/
+canaux_client_avant_7_etapes.py
+canaux_client_erreur_indentation.py
+
+# Local configuration and fingerprints
+empreintes_connues.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
