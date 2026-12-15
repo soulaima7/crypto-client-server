@@ -69,7 +69,8 @@ def send():
             data = form.get("text", "")
             if not data.strip():
                 raise ValueError("Le message est vide.")
-            nom, mime = "", "text/plain"        else:
+            nom, mime = "", "text/plain"
+        else:
             fichier = request.files.get("file")
             if not fichier or not fichier.filename:
                 raise ValueError("Choisissez un fichier " +
